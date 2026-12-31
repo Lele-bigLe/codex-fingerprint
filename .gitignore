@@ -1,0 +1,13 @@
+# 个人登录、环境配置与本地检测结果
+.codex/
+.env*
+auth.json
+config.toml
+*.log
+*.json
+!/.runtime/package.json
+!/.runtime/package-lock.json
+node_modules/
+reports/
+*.zip
+*.lnk
