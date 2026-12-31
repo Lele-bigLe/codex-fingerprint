@@ -60,6 +60,10 @@ cd codex-fingerprint
 - **连接失败**　检查网络和代理。Node.js 22.21+ 的 22.x、24.5 及以上版本会启用环境代理支持，读取 `HTTPS_PROXY`、`HTTP_PROXY` 和 `NO_PROXY`。本工具不会更改系统代理。
 - **只显示英文界面**　中文界面会加载引擎内部模块。若找不到需要的导出，适配器会回退到引擎原生界面。请用当前项目的锁文件重新安装，避免单独替换检测数据。
 
+## 友情社区
+
+欢迎来 [LINUX DO（L 站）](https://linux.do/) 交流 Codex 使用心得和模型指纹检测经验。
+
 ## 第三方声明
 
 检测逻辑和参考数据来自 [Dubias](https://github.com/Ikaleio/dubias)。本仓库保留 [lmfpd 的 MIT 许可和版权声明](LICENSE-lmfpd.txt)。依赖在用户本机安装，分别遵循各自的许可。本项目与 OpenAI 及 Dubias 官方无隶属关系。
